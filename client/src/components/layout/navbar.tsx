@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { NAV_LINKS } from "@/lib/constants";
 import { Menu, X } from "lucide-react";
 import { BookingModal } from "@/components/ui/booking-modal";
+import logo from "@assets/image_1764746369945.png";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -33,11 +34,19 @@ export function Navbar() {
       <div className="container mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <Link href="/">
-          <a className={cn(
-            "text-2xl md:text-3xl font-serif tracking-widest font-medium transition-colors duration-300",
-            !isScrolled && isHome && !mobileMenuOpen ? "text-white" : "text-primary"
-          )}>
-            THE VALORIAN
+          <a className="block relative z-50">
+            <img 
+              src={logo} 
+              alt="THE VALORIAN" 
+              className={cn(
+                "h-12 md:h-16 w-auto object-contain transition-all duration-300",
+                // Invert colors when on white background (scrolled or mobile menu open) to ensure visibility
+                // Assuming the logo provided is light/silver on dark. 
+                // If it has a dark background, this will invert it to light background.
+                // If it's transparent white, this will make it black.
+                (isScrolled || (mobileMenuOpen && !isHome)) ? "invert brightness-0" : ""
+              )}
+            />
           </a>
         </Link>
 

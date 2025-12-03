@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { BOOKING_URL } from "@/lib/constants";
+import logo from "@assets/image_1764746369945.png";
 
 export function Footer() {
   return (
@@ -8,7 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20">
           
           <div className="md:col-span-5 space-y-8">
-            <h2 className="text-3xl font-serif tracking-wider">THE VALORIAN</h2>
+            <img src={logo} alt="THE VALORIAN" className="h-20 w-auto -ml-2" />
             <p className="text-muted-foreground max-w-md leading-relaxed font-light">
               A re-imagined luxury lifestyle destination in the heart of West Hollywood. 
               Where quiet confidence meets modern restraint.
