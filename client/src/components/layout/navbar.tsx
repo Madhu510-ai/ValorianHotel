@@ -55,10 +55,10 @@ export function Navbar() {
           <Button 
             asChild 
             className={cn(
-              "rounded-none px-8 tracking-widest uppercase text-xs h-10 transition-all",
+              "rounded-sm px-8 tracking-widest uppercase text-[11px] font-medium h-9 transition-all duration-300 border",
               !isScrolled && isHome 
-                ? "bg-white text-black hover:bg-white/90" 
-                : "bg-primary text-primary-foreground hover:bg-primary/90"
+                ? "bg-transparent border-white text-white hover:bg-white hover:text-black" 
+                : "bg-transparent border-primary text-primary hover:bg-primary hover:text-white"
             )}
           >
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book Now</a>
