@@ -2,8 +2,8 @@ import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { Reveal, RevealImage } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
-import { BOOKING_URL } from "@/lib/constants";
 import { ArrowRight } from "lucide-react";
+import { BookingModal } from "@/components/ui/booking-modal";
 import heroImage from "@assets/generated_images/luxury_hotel_exterior_at_dusk.png";
 import roomImage from "@assets/generated_images/high-end_minimalist_hotel_suite.png";
 import terraceImage from "@assets/generated_images/bright_luxury_room_with_terrace.png";
@@ -44,14 +44,15 @@ export default function Home() {
               </h1>
             </Reveal>
             <Reveal delay={0.9}>
-              <Button 
-                asChild 
-                className="bg-white/90 backdrop-blur-md text-black border border-white/50 hover:bg-white hover:scale-[1.02] rounded-sm px-12 py-7 text-xs uppercase tracking-[0.2em] transition-all duration-500 ease-out shadow-2xl"
-              >
-                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                  Book Your Stay
-                </a>
-              </Button>
+              <BookingModal 
+                trigger={
+                  <Button 
+                    className="bg-white/90 backdrop-blur-md text-black border border-white/50 hover:bg-white hover:scale-[1.02] rounded-sm px-12 py-7 text-xs uppercase tracking-[0.2em] transition-all duration-500 ease-out shadow-2xl"
+                  >
+                    Book Your Stay
+                  </Button>
+                }
+              />
             </Reveal>
           </div>
         </section>

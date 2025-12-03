@@ -2,8 +2,9 @@ import { Link, useLocation } from "wouter";
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { NAV_LINKS, BOOKING_URL } from "@/lib/constants";
+import { NAV_LINKS } from "@/lib/constants";
 import { Menu, X } from "lucide-react";
+import { BookingModal } from "@/components/ui/booking-modal";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -52,17 +53,20 @@ export function Navbar() {
               </a>
             </Link>
           ))}
-          <Button 
-            asChild 
-            className={cn(
-              "rounded-sm px-8 tracking-widest uppercase text-[11px] font-medium h-9 transition-all duration-300 border",
-              !isScrolled && isHome 
-                ? "bg-transparent border-white text-white hover:bg-white hover:text-black" 
-                : "bg-transparent border-primary text-primary hover:bg-primary hover:text-white"
-            )}
-          >
-            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book Now</a>
-          </Button>
+          <BookingModal 
+            trigger={
+              <Button 
+                className={cn(
+                  "rounded-sm px-8 tracking-widest uppercase text-[11px] font-medium h-9 transition-all duration-300 border",
+                  !isScrolled && isHome 
+                    ? "bg-transparent border-white text-white hover:bg-white hover:text-black" 
+                    : "bg-transparent border-primary text-primary hover:bg-primary hover:text-white"
+                )}
+              >
+                Book Now
+              </Button>
+            }
+          />
         </div>
 
         {/* Mobile Toggle */}
@@ -91,12 +95,15 @@ export function Navbar() {
                   </a>
                 </Link>
               ))}
-               <Button 
-                asChild 
-                className="rounded-none px-10 py-6 mt-8 tracking-widest uppercase text-sm"
-              >
-                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book Now</a>
-              </Button>
+               <BookingModal 
+                 trigger={
+                    <Button 
+                      className="rounded-none px-10 py-6 mt-8 tracking-widest uppercase text-sm"
+                    >
+                      Book Now
+                    </Button>
+                 }
+               />
             </div>
           </div>
         )}

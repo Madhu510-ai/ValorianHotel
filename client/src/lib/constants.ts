@@ -1,11 +1,11 @@
 
 export const NAV_LINKS = [
   { name: "Rooms & Suites", href: "/rooms" },
-  { name: "Dining & Bars", href: "#dining" },
-  { name: "Experiences", href: "#experiences" },
-  { name: "Meetings & Events", href: "#events" },
-  { name: "Gallery", href: "#gallery" },
-  { name: "Offers", href: "#offers" },
+  { name: "Dining & Bars", href: "/dining" },
+  { name: "Experiences", href: "/experiences" },
+  { name: "Meetings & Events", href: "/events" },
+  { name: "Gallery", href: "/gallery" },
+  { name: "Offers", href: "/offers" },
 ];
 
 export const ROOMS_DATA = [

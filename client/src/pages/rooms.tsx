@@ -2,7 +2,8 @@ import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { Reveal, RevealImage } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
-import { ROOMS_DATA, BOOKING_URL } from "@/lib/constants";
+import { ROOMS_DATA } from "@/lib/constants";
+import { BookingModal } from "@/components/ui/booking-modal";
 import suiteImage from "@assets/generated_images/high-end_minimalist_hotel_suite.png";
 import terraceImage from "@assets/generated_images/bright_luxury_room_with_terrace.png";
 import penthouseImage from "@assets/generated_images/luxury_penthouse_living_area.png";
@@ -67,12 +68,15 @@ export default function Rooms() {
                       ))}
                     </div>
 
-                    <Button 
-                      asChild 
-                      className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-none px-8 py-6 uppercase tracking-widest text-xs w-full md:w-auto"
-                    >
-                      <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book This Room</a>
-                    </Button>
+                    <BookingModal 
+                      trigger={
+                        <Button 
+                          className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-none px-8 py-6 uppercase tracking-widest text-xs w-full md:w-auto"
+                        >
+                          Book This Room
+                        </Button>
+                      }
+                    />
                   </Reveal>
                 </div>
               </div>
