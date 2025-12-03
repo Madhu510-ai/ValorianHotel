@@ -135,7 +135,7 @@ export default function Home() {
 
         {/* Dining / Experiences */}
         <section className="py-0">
-          <div className="grid grid-cols-1 md:grid-cols-2 h-auto md:h-[80vh]">
+          <div className="grid grid-cols-1 md:grid-cols-2 h-auto md:min-h-[80vh]">
             <div className="relative h-[60vh] md:h-full overflow-hidden group">
                <img 
                 src={diningImage} 
