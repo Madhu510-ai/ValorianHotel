@@ -6,6 +6,7 @@ import { BOOKING_URL } from "@/lib/constants";
 import { ArrowRight } from "lucide-react";
 import heroImage from "@assets/generated_images/luxury_hotel_exterior_at_dusk.png";
 import roomImage from "@assets/generated_images/high-end_minimalist_hotel_suite.png";
+import terraceImage from "@assets/generated_images/bright_luxury_room_with_terrace.png";
 import diningImage from "@assets/generated_images/moody_luxury_hotel_bar_detail.png";
 import textureImage from "@assets/generated_images/abstract_architectural_texture.png";
 
@@ -119,11 +120,10 @@ export default function Home() {
               
               <Reveal delay={0.3} className="group cursor-pointer md:mt-24">
                 <div className="overflow-hidden mb-6">
-                   {/* Using the same image for demo, in real app would be different */}
                    <RevealImage 
-                    src={roomImage} 
+                    src={terraceImage} 
                     alt="Deluxe King" 
-                    className="aspect-[16/10] transition-transform duration-700 group-hover:scale-105 grayscale-[20%]"
+                    className="aspect-[16/10] transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
                 <h3 className="text-2xl font-serif mb-2 group-hover:text-muted-foreground transition-colors">Deluxe King Terrace</h3>

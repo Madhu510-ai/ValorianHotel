@@ -3,7 +3,15 @@ import { Footer } from "@/components/layout/footer";
 import { Reveal, RevealImage } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
 import { ROOMS_DATA, BOOKING_URL } from "@/lib/constants";
-import roomImage from "@assets/generated_images/high-end_minimalist_hotel_suite.png";
+import suiteImage from "@assets/generated_images/high-end_minimalist_hotel_suite.png";
+import terraceImage from "@assets/generated_images/bright_luxury_room_with_terrace.png";
+import penthouseImage from "@assets/generated_images/luxury_penthouse_living_area.png";
+
+const ROOM_IMAGES = {
+  "deluxe-king": terraceImage,
+  "terrace-suite": suiteImage,
+  "valorian-penthouse": penthouseImage
+};
 
 export default function Rooms() {
   return (
@@ -33,7 +41,7 @@ export default function Rooms() {
                 {/* Image Side */}
                 <div className={`md:col-span-7 ${index % 2 === 1 ? "md:order-2" : "md:order-1"}`}>
                   <RevealImage 
-                    src={roomImage} // In a real app, map this to room.image
+                    src={ROOM_IMAGES[room.id as keyof typeof ROOM_IMAGES] || suiteImage} 
                     alt={room.title}
                     className="aspect-[16/10] w-full shadow-sm"
                   />
