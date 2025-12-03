@@ -1,5 +1,5 @@
-import { BOOKING_URL } from "@/lib/constants";
 import { Link } from "wouter";
+import { BOOKING_URL } from "@/lib/constants";
 
 export function Footer() {
   return (
@@ -14,7 +14,7 @@ export function Footer() {
               Where quiet confidence meets modern restraint.
             </p>
             <div className="pt-4">
-              <a href={BOOKING_URL} className="inline-block border-b border-white/30 pb-1 text-sm uppercase tracking-widest hover:border-white transition-colors">
+              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="inline-block border-b border-white/30 pb-1 text-sm uppercase tracking-widest hover:border-white transition-colors">
                 Reserve Your Stay
               </a>
             </div>
@@ -24,10 +24,10 @@ export function Footer() {
             <h4 className="text-xs uppercase tracking-[0.2em] text-white/50 font-medium">Explore</h4>
             <ul className="space-y-4 text-sm font-light text-white/80">
               <li><Link href="/rooms"><a className="hover:text-white transition-colors">Rooms & Suites</a></Link></li>
-              <li><a href="#" className="hover:text-white transition-colors">Dining & Bars</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Experiences</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Offers</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Press</a></li>
+              <li><Link href="/dining"><a className="hover:text-white transition-colors">Dining & Bars</a></Link></li>
+              <li><Link href="/experiences"><a className="hover:text-white transition-colors">Experiences</a></Link></li>
+              <li><Link href="/about"><a className="hover:text-white transition-colors">Story</a></Link></li>
+              <li><Link href="/offers"><a className="hover:text-white transition-colors">Offers</a></Link></li>
             </ul>
           </div>
 
@@ -37,8 +37,11 @@ export function Footer() {
               <p>8490 Sunset Boulevard</p>
               <p>West Hollywood, CA 90069</p>
               <p className="pt-4">+1 (323) 555-0199</p>
-              <p>concierge@thevalorian.com</p>
+              <p><a href="mailto:concierge@thevalorian.com" className="hover:text-white transition-colors">concierge@thevalorian.com</a></p>
             </address>
+             <div className="pt-4">
+                <Link href="/contact"><a className="text-xs uppercase tracking-wider border-b border-white/30 pb-1 hover:border-white transition-colors">Contact Us</a></Link>
+             </div>
           </div>
 
         </div>

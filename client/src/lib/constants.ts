@@ -3,9 +3,8 @@ export const NAV_LINKS = [
   { name: "Rooms & Suites", href: "/rooms" },
   { name: "Dining & Bars", href: "/dining" },
   { name: "Experiences", href: "/experiences" },
-  { name: "Meetings & Events", href: "/events" },
-  { name: "Gallery", href: "/gallery" },
-  { name: "Offers", href: "/offers" },
+  { name: "About", href: "/about" },
+  { name: "Contact", href: "/contact" },
 ];
 
 export const ROOMS_DATA = [
@@ -35,6 +34,33 @@ export const ROOMS_DATA = [
     features: ["360° Views", "Private Bar", "Butler Service"],
     image: "room-3",
     price: "Inquire"
+  }
+];
+
+export const EXPERIENCES_DATA = [
+  {
+    id: "lobby-bar",
+    title: "The Lobby Bar",
+    description: "An intimate gathering place where art deco influence meets modern mixology. The perfect starting point for your evening.",
+    image: "lobby-bar"
+  },
+  {
+    id: "rooftop",
+    title: "Rooftop Sanctuary",
+    description: "Rise above the city. Our rooftop pool and lounge offers a serene escape by day and a vibrant social scene by night.",
+    image: "rooftop"
+  },
+  {
+    id: "skyline",
+    title: "Skyline Views",
+    description: "From the Hollywood Hills to Downtown LA, The Valorian offers unparalleled vistas of the sprawling city below.",
+    image: "skyline"
+  },
+  {
+    id: "neighborhood",
+    title: "Neighborhood Highlights",
+    description: "Steps from the Sunset Strip, discover the best of West Hollywood's fashion, art, and culinary scenes.",
+    image: "neighborhood"
   }
 ];
 

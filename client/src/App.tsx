@@ -6,6 +6,9 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Rooms from "@/pages/rooms";
+import Experiences from "@/pages/experiences";
+import About from "@/pages/about";
+import Contact from "@/pages/contact";
 import GenericPage from "@/pages/generic";
 
 function Router() {
@@ -13,6 +16,9 @@ function Router() {
     <Switch>
       <Route path="/" component={Home}/>
       <Route path="/rooms" component={Rooms}/>
+      <Route path="/experiences" component={Experiences} />
+      <Route path="/about" component={About} />
+      <Route path="/contact" component={Contact} />
       
       <Route path="/dining">
         <GenericPage 
@@ -22,14 +28,6 @@ function Router() {
         />
       </Route>
       
-      <Route path="/experiences">
-         <GenericPage 
-          title="Experiences" 
-          subtitle="Curated moments designed to immerse you in the culture and energy of Los Angeles."
-          content="The Valorian is your gateway to the best of West Hollywood. Whether it's a private yoga session on our terrace, a guided tour of the local art scene, or exclusive access to the city's most sought-after clubs, our concierge team is dedicated to crafting unforgettable experiences tailored to your interests."
-        />
-      </Route>
-
       <Route path="/events">
          <GenericPage 
           title="Meetings & Events" 
